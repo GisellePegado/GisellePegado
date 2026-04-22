@@ -58,7 +58,7 @@ Cada disciplina, um novo projeto. A cada projeto, novos conceitos e muita práti
 | ------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------- | --------------- |
 | [🎬 prototipo-streaming-figma](https://github.com/GisellePegado/prototipo-streaming-figma) | Protótipo interativo de plataforma de streaming · Design de Interação — UNINTER                     | Figma           |
 | [🍕 app-pizzaria](https://github.com/GisellePegado/app-pizzaria)                           | App de pedido de pizza com 4 versões (APK disponível) · Fundamentos de Design de Sistemas — UNINTER | Figma · Kodular |
-| [📚 app-cadastro-livros](https://github.com/GisellePegado/app-cadastro-livros)             | App de gerenciamento de acervo de livros · Fundamentos de Design de Sistemas — UNINTER              | Figma · Kodular |
+| [📚 app-catalogo-livros](https://github.com/GisellePegado/app-catalogo-livros)             | App de gerenciamento de acervo de livros · Fundamentos de Design de Sistemas — UNINTER              | Figma · Kodular |
 | [🧮 app-calculadora-simples](https://github.com/GisellePegado/app-calculadora-simples)     | Calculadora funcional · Fundamentos de Design de Sistemas — UNINTER                                 | Figma · Kodular |
 
 ### 🐍 Python
